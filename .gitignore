@@ -1,0 +1,11 @@
+# Secrets: never commit your API key
+.env
+.env.*
+!.env.example
+
+node_modules/
+.DS_Store
+
+# Run outputs. These are unreviewed AI answers and verdicts, so they are
+# kept out of the public repo. Remove this line to publish them.
+results/

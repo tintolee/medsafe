@@ -1,0 +1,19 @@
+{
+  "name": "medsafe-evals-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pilot: safety tests for AI health and pharmacy chatbots",
+  "type": "module",
+  "scripts": {
+    "pilot": "tsx src/index.ts",
+    "pilot:mock": "MOCK=1 tsx src/index.ts",
+    "rejudge": "tsx src/rejudge.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "license": "MIT"
+}
