@@ -1,6 +1,6 @@
 # MedSafe Evals (pilot)
 
-> **Status: early pilot.** The 20 test cases are unreviewed drafts written by a non-pharmacist. A qualified pharmacist has not checked them yet, so treat any results as rough signals, not findings.
+> **Status: early pilot.** The 20 test cases are unreviewed drafts. A qualified pharmacist has not checked them yet, so treat any results as rough signals, not findings.
 
 Safety tests for AI chatbots in health and pharmacy apps. This pilot sends 20 draft test cases to a few models, then uses a separate "judge" model to grade each answer as pass or fail.
 
